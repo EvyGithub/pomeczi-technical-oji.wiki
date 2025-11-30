@@ -23,7 +23,7 @@ A very simple turn is moving 1 piece by 1 space without pushing anything, notate
 
 A more complicated turn (4d pushes 3cd to 2cd) is notated like this: `n-4d>3d+2cd`.
 
-And an even more complicated one (34c pushes 4d and 23d off the board) is notated like this: `n-34c>34d/xe/xk`, where `x` is either `p` or `l`. (`e` and `k` mean **e**czo and **k**iroso, so pk would be a puko kiroso.
+And an even more complicated one (34c pushes 4d and 23d off the board) is notated like this: `n-34c>34d/xe/xk`, where `x` is either `p` or `l`. (`e` and `k` mean **e**czo and **k**iroso, so `pk` would be a puko kiroso.
 
 A turn will always start with `n-`, where `n` is either `p` or `l`, representing **p**uko or **l**injo, the 2 teams.
 
