@@ -1,4 +1,5 @@
 # board state notation
+
 1 string containing the stored information on a standard 4x4 pomeczi board
 ---
 
