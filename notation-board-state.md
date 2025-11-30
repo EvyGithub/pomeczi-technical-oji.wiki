@@ -4,7 +4,7 @@
 
 This is mainly used to generate images with a soon-to-be [imagemagick](https://imagemagick.org/) script, or save board states to come back to later.
 
-A board string will always look like this `x/x/x/x;x/x/x/x;x/x/x/x;x/x/x/x`, where `x` is a value that represents a eczo, or any of the directions of half of a kiroso. For simplicity reasons, I will replace the `;` with a newline and add spaces to line everything up in a grid. The first `x/x/x/x` is 1a~1d, the second is 2a~2d, the last is 4a~4d.
+A board string will always look like this `x/x/x/x;x/x/x/x;x/x/x/x;x/x/x/x`, where `x` is a value that represents a eczo, or any of the directions of half of a kiroso. For simplicity reasons, I will replace the `;` with a newline and add spaces to line everything up in a grid. The first `x/x/x/x` is 1a\~1d, the second is 2a\~2d, the last is 4a\~4d.
 
 # eczo
 Very simple. `pe` or `le` wherever it goes.
