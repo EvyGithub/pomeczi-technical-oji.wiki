@@ -1,7 +1,6 @@
-# board state notation
-
+# board state notation  
 1 string containing the stored information on a standard 4x4 pomeczi board
----
+<hr>
 
 This is mainly used to generate images with a soon-to-be [imagemagick](https://imagemagick.org/) script, or save board states to come back to later.
 
