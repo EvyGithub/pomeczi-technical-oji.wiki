@@ -4,7 +4,7 @@
 
 This is mainly used to generate images with a soon-to-be [imagemagick](https://imagemagick.org/) script, or save board states to come back to later.
 
-A board string will always look like this `x/x/x/x;x/x/x/x;x/x/x/x;x/x/x/x;n`, where `x` is a value that represents a eczo, or any of the directions of half of a kiroso. `n` is the next team's turn (`p` or `l`), ie who will play when the board is loaded (so if you save a board after a linjo turn, it will save with `p`.)
+A board string will always look like this `x/x/x/x;x/x/x/x;x/x/x/x;x/x/x/x-n`, where `x` is a value that represents a eczo, or any of the directions of half of a kiroso. There are 16 `x`s, which represent the 16 cells on the board. `n` is the next team's turn (`p` or `l`), ie who will play when the board is loaded (so if you save a board after a linjo turn, it will save with `p`.)
 
 The first `x/x/x/x` is 1a\~1d, the second is 2a\~2d, the last is 4a\~4d.
 
@@ -21,6 +21,6 @@ So, a puko kiroso on 23a would be
 ###/###/###/###;
 pkj/###/###/###;
 pkk/###/###/###;
-###/###/###/###;n
+###/###/###/###-n
 ```
 where `###` is anything. Cells can be empty/blank, and is represented by `###//###`. This is not a fixed-width expression, and probably should be parsed with some kind of string split operation. (I would use python `.split("/")`)
