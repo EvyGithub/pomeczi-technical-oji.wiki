@@ -4,7 +4,11 @@
 
 This is mainly used to generate images with a soon-to-be [imagemagick](https://imagemagick.org/) script, or save board states to come back to later.
 
-A board string will always look like this `x/x/x/x;x/x/x/x;x/x/x/x;x/x/x/x`, where `x` is a value that represents a eczo, or any of the directions of half of a kiroso. For simplicity reasons, I will replace the `;` with a newline and add spaces to line everything up in a grid. The first `x/x/x/x` is 1a\~1d, the second is 2a\~2d, the last is 4a\~4d.
+A board string will always look like this `x/x/x/x;x/x/x/x;x/x/x/x;x/x/x/x;n`, where `x` is a value that represents a eczo, or any of the directions of half of a kiroso. `n` is the next team's turn (`p` or `l`), ie who will play when the board is loaded (so if you save a board after a linjo turn, it will save with `p`.)
+
+The first `x/x/x/x` is 1a\~1d, the second is 2a\~2d, the last is 4a\~4d.
+
+For simplicity reasons, I will add a newline after `;`.
 
 # eczo
 Very simple. `pe` or `le` wherever it goes.
@@ -14,9 +18,9 @@ Since I don't care, kiroso is `pk?` or `lk?`, where `?` is a direction that the 
 
 So, a puko kiroso on 23a would be
 ```
-###/###/###/###
-pkj/###/###/###
-pkk/###/###/###
-###/###/###/###
+###/###/###/###;
+pkj/###/###/###;
+pkk/###/###/###;
+###/###/###/###;n
 ```
 where `###` is anything. Cells can be empty/blank, and is represented by `###//###`. This is not a fixed-width expression, and probably should be parsed with some kind of string split operation. (I would use python `.split("/")`)
