@@ -23,4 +23,4 @@ pkj/###/###/###;
 pkk/###/###/###;
 ###/###/###/###-n
 ```
-where `###` is anything. Cells can be empty/blank, and is represented by `###//###`. This is not a fixed-width expression, and probably should be parsed with some kind of string split operation. (I would use python `.split("/")`)
+where `###` is anything. Cells can be empty/blank, and is represented by `###//###` (where there is nothing between `/`s). This is not a fixed-width expression, and probably should be parsed with some kind of string split operation. (I would use python `.split("/")`)
