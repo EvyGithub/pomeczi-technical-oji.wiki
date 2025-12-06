@@ -3,7 +3,7 @@ For the sole reason of "I felt like it", I made a chess-styled notation system t
 Here's how it works, in a probably really badly explained way:
 
 # coordinates
-A 4x4 pomeczi board has coordinates `a1`~`d4`, `a1` being the top left corner and `d4` being the bottom right. In the "standard view", `a`, `b`, `c`, `d` will always be on top/bottom side (represents "x" coordinate), and `1`, `2`, `3`, `4` will always be on the left/right side (represents "y" coordinate).
+A 4x4 pomeczi board has coordinates `a1`~`d4`, `a1` being the top left corner (from the puko perspective) and `d4` being the bottom right. In the "standard view", `a`, `b`, `c`, `d` will always be on top/bottom side (represents "x" coordinate), and `1`, `2`, `3`, `4` will always be on the left/right side (represents "y" coordinate).
 
 The "standard view" is the same as chess, so that `a1` is always in the same location for everyone playing or spectating.
 
