@@ -10,6 +10,9 @@ The first `x/x/x/x` is 1a\~1d, the second is 2a\~2d, the last is 4a\~4d.
 
 For simplicity reasons, I will add a newline after `;`.
 
+# blank
+`x`. Simple enough
+
 # eczo
 Very simple. `pe` or `le` wherever it goes.
 
@@ -23,4 +26,4 @@ pkj/###/###/###;
 pkk/###/###/###;
 ###/###/###/###-n
 ```
-where `###` is anything. Cells can be empty/blank, and is represented by `###//###` (where there is nothing between `/`s). This is not a fixed-width expression, and probably should be parsed with some kind of string split operation. (I would use python `.split("/")`)
+where `###` is anything. Cells can be empty/blank, and is represented by `###/x/###`. This is not a fixed-width expression, and probably should be parsed with some kind of string split operation.
