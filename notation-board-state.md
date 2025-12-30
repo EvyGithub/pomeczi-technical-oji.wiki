@@ -27,3 +27,19 @@ pkk/###/###/###;
 ###/###/###/###-n
 ```
 where `###` is anything. Cells can be empty/blank, and is represented by `###/x/###`. This is not a fixed-width expression, and probably should be parsed with some kind of string split operation.
+
+# gd
+because GD can only store numbers (and/or is much easier to work with), I made a seperate version that directly translates to the save string above
+| gd | string |
+|----------|---------|
+| `0`      | `x`     |
+| `1`      | `pe`    |
+| `2`      | `le`    |
+| `3`      | `pkh`   |
+| `4`      | `pkj`   |
+| `5`      | `pkk`   |
+| `6`      | `pkl`   |
+| `7`      | `lkh`   |
+| `8`      | `lkj`   |
+| `9`      | `lkk`   |
+| `10`     | `lkl`   |
