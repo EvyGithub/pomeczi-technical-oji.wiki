@@ -1,6 +1,14 @@
-originally on discord
+(originally on discord)
 
-I think a basic one is
+# variation list
+| variation name | serial |
+|:---:|:---:|
+| pomeczi (aisoja) | `4d-2i-01ww-2c-2k-6p-1t-11x-2s` |
+| tazuri (malpomeczi) | `7g-2i-1ww-2c-30k-212p-3t-3x-` |
+| pomeczi malrziva | `4d-2i-01lw-2c-2k-6p-1ct-11cx-0s` |
+
+# overcomplicated system (one could say it's ejo tazurija)
+> I think a basic one is
 
 `#@-#i-#w-#@c-?k-#p-#@t#x-#s`
 
@@ -15,5 +23,3 @@ where `#` is number, `@` is letter, `?` is 0/1 (boolean)
 - `#@t` is how pieces move. since most games have more than 1 type, `#` should be based off of the most common piece/move present in the game (or the piece that has the highest amount in game). `0` = can't move at all, `1` = can move freely hjkl (these do not specify how many spaces, only direction), `01` = can only move when pushed by something else, `2` = only diagonally, `12` = hjkl or diagonal, `3` is other/custom. add `c` for only on conditional. aisoja is `1t`
 - `#@x` is how pieces push other pieces. same as `#@t`, based off of most common piece. `0` = cannot push whatsoever, `1#` = chain push in the direction only, allowed up to `#` more pieces. Use `10x` for no limit. `2#` = same as `1#` but does not have to be in the push direction. `3` is other or custom. add `c` for only on conditional. aisoja is `11x`
 - `#s` is how time/stalling is handled. `0` = no stall handling (infinite loops, pushbacks, etc are allowed), `1#` = lose when repeat `#` times (repeating an identical position (although not 100% clearly defined) or what someone would consider "stalling" makes you lose upon reaching that position `#` times), `2` = illegal/invalid move (if a player does a move to "stall", that won't count as a move and they have to make another move), `3@` = timer (there is a time limit, whether it's 1 for the whole game or 1 per player), @ is `w`, `l`, xau `d`, determines what happens when time is up. you can combine multiple numbers; put them in ascending order `03ls` = stalling is allowed, but lose when time is up. `4` = other. aisoja is `2s`
-
-# examples
