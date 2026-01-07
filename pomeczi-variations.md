@@ -3,9 +3,9 @@
 # variation list
 | variation name | serial |
 |:---:|:---:|
-| pomeczi (aisoja) | `4d-2i-01ww-2c-2k-6p-1t-11x-2s` |
-| tazuri (malpomeczi) | `7g-2i-1ww-2c-30k-212p-3t-3x-` |
-| pomeczi malrziva | `4d-2i-01lw-2c-2k-6p-1ct-11cx-0s` |
+| [pomeczi (aisoja)](https://docs.google.com/document/d/1YU9TIT7csXiapUKa7T5nVsufLEoAXxZLhzkta5Y4ztQ/edit?usp=sharing) | `4d-2i-01ww-2c-2k-6p-1t-11x-2s` |
+| [tazuri (malpomeczi)](https://docs.google.com/document/d/16QRG6HirOMMhGoSqHDvAyjSNsHbJhN7_A3Y1VqXoZww/edit?usp=sharing) | `7g-2i-1ww-2c-30k-212p-3t-3x-` |
+| [pomeczi malrziva](https://docs.google.com/document/d/1dJg5MtPpmZlHaadh4W-WVW8iGBrwojbFHeUhf3nlE1U/edit?usp=sharing) | `4d-2i-01lw-2c-2k-6p-1ct-11cx-0s` |
 
 # overcomplicated system (one could say it's ejo tazurija)
 evylah 2026-01-06 16:01
