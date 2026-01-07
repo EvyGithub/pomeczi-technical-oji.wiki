@@ -8,9 +8,7 @@
 | pomeczi malrziva | `4d-2i-01lw-2c-2k-6p-1ct-11cx-0s` |
 
 # overcomplicated system (one could say it's ejo tazurija)
-> I think a basic one is
-
-`#@-#i-#w-#@c-?k-#p-#@t#x-#s`
+> I think a basic one is `#@-#i-#w-#@c-?k-#p-#@t-#@x-#s`
 
 where `#` is number, `@` is letter, `?` is 0/1 (boolean)
 
